@@ -60,7 +60,7 @@ func _ready() -> void:
 	popup.add_radio_check_item("Icons", SLOT_MODE_ICONS)
 	popup.add_radio_check_item("Text", SLOT_MODE_TEXT)
 	popup.add_separator()
-	popup.add_radio_check_item("Refresh All Previews", REFRESH_ALL_PREVIEWS)
+	popup.add_item("Refresh All Previews", REFRESH_ALL_PREVIEWS)
 	
 	popup.set_item_checked(0, true)
 	set_slot_mode(SLOT_MODE_ICONS)

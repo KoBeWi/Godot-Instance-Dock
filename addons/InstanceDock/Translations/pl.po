@@ -30,13 +30,13 @@ msgstr "Filtruj instancje"
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
 msgid "Add tab to continue."
-msgstr "Dodaj kartę, by kontynuować."
+msgstr "Dodaj kartę, aby kontynuować."
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
 msgid ""
 "Drag scene from file system on a slot to assign or right-click to Quick Load."
 msgstr ""
-"Przeciągnij scenę z Systemu plików na slot lub kliknij prawym, by szybko "
+"Przeciągnij scenę z Systemu plików na slot lub kliknij prawym, aby szybko "
 "wczytać."
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
@@ -45,7 +45,7 @@ msgstr "Rodzic"
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
 msgid "Drop Node to assign"
-msgstr "Upuść węzeł, by przypisać"
+msgstr "Upuść węzeł, aby przypisać"
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
 msgid "Paint Mode"
@@ -66,7 +66,7 @@ msgstr "Nazwa karty"
 #: addons/InstanceDock/Scenes/InstanceSlot.tscn
 #: addons/InstanceDock/Scenes/InstanceSlotText.tscn
 msgid "Drop scene to assign"
-msgstr "Upuść scenę, by przypisać"
+msgstr "Upuść scenę, aby przypisać"
 
 #: addons/InstanceDock/Scenes/InstanceSlot.tscn
 msgid "Instances"
@@ -114,7 +114,7 @@ msgstr "Nadpisane:"
 
 #: addons/InstanceDock/Scripts/PaintMode.gd
 msgid "(Re)Select any CanvasItem to start"
-msgstr "Wybierz (ponownie) jakiś CanvasItem, by rozpocząć"
+msgstr "Wybierz (ponownie) jakiś CanvasItem, aby rozpocząć"
 
 #: addons/InstanceDock/Scripts/PaintMode.gd
 msgid "Click instance slot to select"
