@@ -14,8 +14,8 @@ enum MenuOption { EDIT, FIND, MODIFY, REMOVE, REFRESH, CLEAR, QUICK_LOAD }
 
 @onready var loading_icon: Sprite2D = %Loading
 @onready var loading_animator: AnimationPlayer = %AnimationPlayer
-@onready var timer: Timer = $Timer
-@onready var has_overrides: TextureRect = $HasOverrides
+@onready var timer: Timer = %Timer
+@onready var has_overrides: TextureRect = %HasOverrides
 @onready var text_label: Label = %Label
 
 var data: InstanceDock.InstanceDock_Data.InstanceDock_Instance

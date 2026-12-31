@@ -97,6 +97,7 @@ vertical_alignment = 1
 autowrap_mode = 2
 
 [node name="HasOverrides" type="TextureRect" parent="." unique_id=1557935325]
+unique_name_in_owner = true
 visible = false
 texture_filter = 1
 layout_mode = 2
@@ -123,6 +124,7 @@ unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_u8ud1")
 
 [node name="Timer" type="Timer" parent="." unique_id=228240075]
+unique_name_in_owner = true
 wait_time = 0.5
 one_shot = true
 

@@ -1,8 +1,15 @@
 [gd_scene format=3 uid="uid://d3a6r5br2nw5"]
 
 [ext_resource type="Script" uid="uid://c0f7ht031r3t8" path="res://addons/InstanceDock/Scripts/InstanceDock.gd" id="1_lolgq"]
-[ext_resource type="Texture2D" uid="uid://buv26pii10cx2" path="res://addons/InstanceDock/Textures/Add.svg" id="2_gdgx1"]
-[ext_resource type="Texture2D" uid="uid://doleo6g38lico" path="res://addons/InstanceDock/Textures/GuiTabMenuHl.svg" id="3_bps6t"]
+[ext_resource type="Script" uid="uid://bqe4kf4y7d51m" path="res://addons/InstanceDock/Scripts/EditorTexture.gd" id="2_wh8ha"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_2kuir"]
+script = ExtResource("2_wh8ha")
+icon_name = &"Add"
+
+[sub_resource type="ImageTexture" id="ImageTexture_3uo11"]
+script = ExtResource("2_wh8ha")
+icon_name = &"GuiTabMenuHl"
 
 [node name="InstanceDock" type="EditorDock" unique_id=2014298426]
 anchors_preset = 9
@@ -41,7 +48,7 @@ drag_to_rearrange_enabled = true
 
 [node name="Button" type="Button" parent="HBoxContainer/VBoxContainer/TabPanel/HBoxContainer" unique_id=1928027103]
 layout_mode = 2
-icon = ExtResource("2_gdgx1")
+icon = SubResource("ImageTexture_2kuir")
 
 [node name="TopContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=1211122357]
 unique_name_in_owner = true
@@ -57,7 +64,7 @@ clear_button_enabled = true
 [node name="ViewMenu" type="MenuButton" parent="HBoxContainer/VBoxContainer/TopContainer" unique_id=1445183230]
 unique_name_in_owner = true
 layout_mode = 2
-icon = ExtResource("3_bps6t")
+icon = SubResource("ImageTexture_3uo11")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=1627005047]
 layout_mode = 2
