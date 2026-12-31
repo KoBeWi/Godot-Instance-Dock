@@ -176,7 +176,7 @@ func do_reparent(node: Node, to: Node):
 func on_add_tab_pressed() -> void:
 	tab_add_name.text = "" # NO_TRANSLATE
 	tab_add_confirm.reset_size()
-	tab_add_confirm.popup_centered()
+	tab_add_confirm.popup_centered(Vector2i(400, 0))
 	tab_add_name.grab_focus.call_deferred()
 
 func add_tab_confirm(q = null) -> void:

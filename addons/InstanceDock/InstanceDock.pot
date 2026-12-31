@@ -5,7 +5,6 @@
 # res://addons/InstanceDock/Scripts/InstanceDock.gd
 # res://addons/InstanceDock/Scripts/InstancePropertyEdit.gd
 # res://addons/InstanceDock/Scripts/InstanceSlot.gd
-# res://addons/InstanceDock/Scripts/PaintMode.gd
 # res://addons/InstanceDock/InstanceDockPlugin.gd
 #
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
@@ -17,6 +16,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
+
+#: addons/InstanceDock/Scenes/InstanceDock.tscn
+msgid "Instances"
+msgstr ""
+
+#: addons/InstanceDock/Scenes/InstanceDock.tscn
+msgid "Add new tab."
+msgstr ""
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
 msgid "Filter Instances"
@@ -31,23 +38,11 @@ msgid "Drag scene from file system on a slot to assign or right-click to Quick L
 msgstr ""
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
-msgid "Parent"
-msgstr ""
-
-#: addons/InstanceDock/Scenes/InstanceDock.tscn
-msgid "Drop Node to assign"
-msgstr ""
-
-#: addons/InstanceDock/Scenes/InstanceDock.tscn
-msgid "Paint Mode"
-msgstr ""
-
-#: addons/InstanceDock/Scenes/InstanceDock.tscn
-msgid "Snap"
-msgstr ""
-
-#: addons/InstanceDock/Scenes/InstanceDock.tscn
 msgid "This will permanently remove the tab. Continue?"
+msgstr ""
+
+#: addons/InstanceDock/Scenes/InstanceDock.tscn
+msgid "Create New Tab"
 msgstr ""
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
@@ -59,58 +54,46 @@ msgstr ""
 msgid "Drop scene to assign"
 msgstr ""
 
-#: addons/InstanceDock/Scenes/InstanceSlot.tscn
-msgid "Instances"
-msgstr ""
-
-#: addons/InstanceDock/Scripts/InstanceDock.gd
+#: addons/InstanceDock/Scripts/InstanceDock.gd:60
 msgid "Icons"
 msgstr ""
 
-#: addons/InstanceDock/Scripts/InstanceDock.gd
+#: addons/InstanceDock/Scripts/InstanceDock.gd:61
 msgid "Text"
 msgstr ""
 
-#: addons/InstanceDock/Scripts/InstanceDock.gd
+#: addons/InstanceDock/Scripts/InstanceDock.gd:63
 msgid "Refresh All Previews"
 msgstr ""
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:133
 msgid "Open Scene"
 msgstr ""
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:134
 msgid "Override Properties"
 msgstr ""
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
-msgid "Remove"
-msgstr ""
-
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:139
 msgid "Remove Custom Icon"
 msgstr ""
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:141
 msgid "Refresh Icon"
 msgstr ""
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:142
+msgid "Remove"
+msgstr ""
+
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:145
+msgid "Show in FileSystem"
+msgstr ""
+
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:147
 msgid "Quick Load..."
 msgstr ""
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:212
 msgid "Overrides:"
-msgstr ""
-
-#: addons/InstanceDock/Scripts/PaintMode.gd
-msgid "(Re)Select any CanvasItem to start"
-msgstr ""
-
-#: addons/InstanceDock/Scripts/PaintMode.gd
-msgid "Click instance slot to select"
-msgstr ""
-
-#: addons/InstanceDock/Scripts/PaintMode.gd
-msgid "Use LMB to paint instance"
 msgstr ""

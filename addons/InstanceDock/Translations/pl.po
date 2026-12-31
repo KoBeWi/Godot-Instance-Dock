@@ -22,7 +22,15 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.9\n"
+
+#: addons/InstanceDock/Scenes/InstanceDock.tscn
+msgid "Instances"
+msgstr "Instancje"
+
+#: addons/InstanceDock/Scenes/InstanceDock.tscn
+msgid "Add new tab."
+msgstr "Dodaj nową kartę."
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
 msgid "Filter Instances"
@@ -40,24 +48,12 @@ msgstr ""
 "wczytać."
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
-msgid "Parent"
-msgstr "Rodzic"
-
-#: addons/InstanceDock/Scenes/InstanceDock.tscn
-msgid "Drop Node to assign"
-msgstr "Upuść węzeł, aby przypisać"
-
-#: addons/InstanceDock/Scenes/InstanceDock.tscn
-msgid "Paint Mode"
-msgstr "Tryb malowania"
-
-#: addons/InstanceDock/Scenes/InstanceDock.tscn
-msgid "Snap"
-msgstr "Przyciąganie"
-
-#: addons/InstanceDock/Scenes/InstanceDock.tscn
 msgid "This will permanently remove the tab. Continue?"
 msgstr "Karta zostanie bezpowrotnie usunięta. Kontynuować?"
+
+#: addons/InstanceDock/Scenes/InstanceDock.tscn
+msgid "Create New Tab"
+msgstr "Utwórz nową kartę"
 
 #: addons/InstanceDock/Scenes/InstanceDock.tscn
 msgid "Tab name"
@@ -68,58 +64,67 @@ msgstr "Nazwa karty"
 msgid "Drop scene to assign"
 msgstr "Upuść scenę, aby przypisać"
 
-#: addons/InstanceDock/Scenes/InstanceSlot.tscn
-msgid "Instances"
-msgstr "Instancje"
-
-#: addons/InstanceDock/Scripts/InstanceDock.gd
+#: addons/InstanceDock/Scripts/InstanceDock.gd:60
 msgid "Icons"
 msgstr "Ikony"
 
-#: addons/InstanceDock/Scripts/InstanceDock.gd
+#: addons/InstanceDock/Scripts/InstanceDock.gd:61
 msgid "Text"
 msgstr "Tekst"
 
-#: addons/InstanceDock/Scripts/InstanceDock.gd
+#: addons/InstanceDock/Scripts/InstanceDock.gd:63
 msgid "Refresh All Previews"
 msgstr "Odśwież wszystkie podglądy"
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:133
 msgid "Open Scene"
 msgstr "Otwórz scenę"
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:134
 msgid "Override Properties"
 msgstr "Nadpisz właściwości"
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
-msgid "Remove"
-msgstr "Usuń"
-
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:139
 msgid "Remove Custom Icon"
 msgstr "Usuń własną ikonę"
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:141
 msgid "Refresh Icon"
 msgstr "Odśwież ikonę"
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:142
+msgid "Remove"
+msgstr "Usuń"
+
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:145
+msgid "Show in FileSystem"
+msgstr "Pokaż w systemie plików"
+
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:147
 msgid "Quick Load..."
 msgstr "Szybko wczytaj..."
 
-#: addons/InstanceDock/Scripts/InstanceSlot.gd
+#: addons/InstanceDock/Scripts/InstanceSlot.gd:212
 msgid "Overrides:"
 msgstr "Nadpisane:"
 
-#: addons/InstanceDock/Scripts/PaintMode.gd
-msgid "(Re)Select any CanvasItem to start"
-msgstr "Wybierz (ponownie) jakiś CanvasItem, aby rozpocząć"
+#~ msgid "Parent"
+#~ msgstr "Rodzic"
 
-#: addons/InstanceDock/Scripts/PaintMode.gd
-msgid "Click instance slot to select"
-msgstr "Kliknij instancję, żeby wybrać"
+#~ msgid "Drop Node to assign"
+#~ msgstr "Upuść węzeł, aby przypisać"
 
-#: addons/InstanceDock/Scripts/PaintMode.gd
-msgid "Use LMB to paint instance"
-msgstr "Użyj LPM, by malować instancję"
+#~ msgid "Paint Mode"
+#~ msgstr "Tryb malowania"
+
+#~ msgid "Snap"
+#~ msgstr "Przyciąganie"
+
+#~ msgid "(Re)Select any CanvasItem to start"
+#~ msgstr "Wybierz (ponownie) jakiś CanvasItem, aby rozpocząć"
+
+#~ msgid "Click instance slot to select"
+#~ msgstr "Kliknij instancję, żeby wybrać"
+
+#~ msgid "Use LMB to paint instance"
+#~ msgstr "Użyj LPM, by malować instancję"

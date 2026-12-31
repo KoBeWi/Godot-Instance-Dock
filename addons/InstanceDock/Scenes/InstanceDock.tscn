@@ -48,6 +48,8 @@ drag_to_rearrange_enabled = true
 
 [node name="Button" type="Button" parent="HBoxContainer/VBoxContainer/TabPanel/HBoxContainer" unique_id=1928027103]
 layout_mode = 2
+tooltip_text = "Add new tab."
+theme_type_variation = &"FlatButton"
 icon = SubResource("ImageTexture_2kuir")
 
 [node name="TopContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=1211122357]
@@ -64,7 +66,9 @@ clear_button_enabled = true
 [node name="ViewMenu" type="MenuButton" parent="HBoxContainer/VBoxContainer/TopContainer" unique_id=1445183230]
 unique_name_in_owner = true
 layout_mode = 2
+theme_type_variation = &"FlatMenuButton"
 icon = SubResource("ImageTexture_3uo11")
+flat = false
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=1627005047]
 layout_mode = 2
@@ -123,16 +127,18 @@ dialog_text = "This will permanently remove the tab. Continue?"
 
 [node name="AddTabConfirm" type="ConfirmationDialog" parent="Dialogs" unique_id=2025521994]
 unique_name_in_owner = true
-size = Vector2i(200, 88)
+oversampling_override = 1.0
+title = "Create New Tab"
+size = Vector2i(244, 89)
 
 [node name="AddTabName" type="LineEdit" parent="Dialogs/AddTabConfirm" unique_id=966482879]
 unique_name_in_owner = true
 anchors_preset = 10
 anchor_right = 1.0
-offset_left = 8.0
-offset_top = 8.0
-offset_right = -8.0
-offset_bottom = 39.0
+offset_left = 9.0
+offset_top = 9.0
+offset_right = -9.0
+offset_bottom = 38.0
 placeholder_text = "Tab name"
 
 [node name="Viewport" type="SubViewport" parent="." unique_id=920022363]
