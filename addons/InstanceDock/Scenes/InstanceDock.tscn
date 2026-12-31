@@ -19,7 +19,7 @@ grow_vertical = 2
 title = "Instances"
 icon_name = &"PackedScene"
 default_slot = 3
-available_layouts = 7
+available_layouts = 15
 script = ExtResource("1_lolgq")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1067319394]

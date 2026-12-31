@@ -57,29 +57,11 @@ The icons are created when the dock is opened for the first time. It may take so
 
 Afterwards the icons are cached inside `InstanceIconCache` subdirectory of your `.godot` folder, so they load faster. The cache can be invalidated by refreshing the icon manually from the context menu.
 
-## Painting mode
+## Scene painter
 
-This feature allows you to draw the scenes directly in the 2D viewport, without needing to drag and drop. It supports basic grid snapping and allows for faster placement of multiple instances.
+Instance dock integrates with the Godot's built-in 2D scene painter. When painting is active, clicking any instance in the dock will forward it to the painter.
 
-You can access it by unfolding the bottom subpanel and enabling Paint Mode.
-
-![](Media/ReadmeWherePaint.png)
-
-Due to engine limitations, you need to select a CanvasItem (Node2D or Control) in the scene tree to start painting. You can select scenes by clicking them (Paint Mode disables drag and drop) and then draw with left mouse button.
-
-![](Media/ReadmePaint.gif)
-
-When you enable Snap, the editor will display a basic grid near the cursor and the instance will be snapped to the grid. With snap enabled you can also paint continuously.
-
-![](Media/ReadmeGrid.png)
-
-### Default parent
-
-When painting, the instances are by default created under the selected Node. You can change the default parent node by drag and dropping a node to the Parent field.
-
-![](Media/ReadmeDefaultParent.gif)
-
-When not using Paint Mode, the scenes from the dock have the same dragging behavior as scenes from FileSystem, i.e. the Node is added to scene root by default, hold Ctrl to add it as child of the selected node, hold Shift to add it as sibling of the selected node. If a default Parent is assigned and the node is added under the scene root, it automatically gets reparented to the selected parent.
+![](Media/ReadmePainting.webp)
 
 ## Other info
 
